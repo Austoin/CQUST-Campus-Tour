@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>虎溪校区 · 分栋图册</title>
+<style>
+:root{--pine:#193e3b;--ink:#162f34;--line:#d7ded7;--accent:#9d4028}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f2;color:var(--ink);font-family:"Microsoft YaHei UI","Noto Sans SC",sans-serif}
+main,header{width:min(1460px,96%);margin:auto}
+header{display:flex;gap:20px;align-items:center;border-bottom:1px solid #b6c4bb;padding:22px 0;flex-wrap:wrap}
+h1{font-size:clamp(18px,2.2vw,29px);margin:0 12px 0 0;font-weight:700}
+small{font-size:13px;color:#546763}
+nav{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
+a{color:var(--pine);text-decoration:none;border-bottom:1px solid #a9b9ae;padding-bottom:2px;font-size:14px}
+a:hover{color:var(--accent)}
+main{display:grid;grid-template-columns:minmax(250px,24%) 1fr;gap:3%;padding:23px 0}
+aside{border-right:1px solid var(--line);padding-right:17px}
+input{width:100%;border:1px solid #bfcac2;border-radius:7px;background:white;padding:11px;color:var(--ink);font:inherit;font-size:14px}
+#list{height:calc(100vh - 238px);min-height:400px;overflow:auto;margin-top:11px;scrollbar-width:thin}
+button{border:0;font:inherit;background:transparent;color:var(--pine);font-size:14px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #b67356;outline-offset:-3px}
+#list button{padding:13px 10px;width:100%;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+#list button span{font:14px ui-monospace,monospace;font-variant-numeric:tabular-nums;display:inline-block;width:38px;color:var(--accent)}
+button:hover{background:#e3ebe6}
+button[aria-pressed=true],#list button[aria-pressed=true] span{color:white;background:var(--pine)}
+article{min-width:0}
+figure{margin:0;display:flex;flex-direction:column;gap:12px}
+#bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#bar button{border:1px solid var(--line);padding:8px 16px}
+#bar div{display:flex}
+h2{font-size:clamp(20px,2.1vw,30px);margin:0}
+#id{color:var(--accent);font-size:19px;font-family:monospace;margin-right:14px}
+#picture{display:block;width:100%;aspect-ratio:1.6;object-fit:contain;max-height:calc(100vh - 350px);min-height:280px;border-radius:5px}
+#open{background:#dfe6e8;display:block;border:0;border-radius:5px;padding:0}
+#open[data-view="1"]{background:#e3e8e4}
+p{font-size:15px;line-height:1.75;margin:0}
+#tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:4px}
+#tools a:first-child{border:0;background:var(--pine);color:white;padding:10px 17px;border-radius:5px}
+footer{padding:15px 0;margin-top:17px;border-top:1px solid var(--line);font-size:13px;line-height:1.8;color:#566761}
+@media(max-width:760px){main{display:flex;flex-direction:column;gap:18px}header{gap:10px}nav{margin:0;gap:12px}aside{border:0;padding:0}#list{height:114px;min-height:0}#list button{width:50%;font-size:13px;padding:9px 6px}#list button span{width:27px}#picture{min-height:0;max-height:unset}#bar button{padding:7px 9px}}
+</style></head>
+<body>
+<header><h1>重庆科技大学 · 校园建筑</h1><small>虎溪校区　/　漫游图册</small>
+<nav><a href="展示/校园实景/校区全景.png">校园鸟瞰</a><a href="展示/release/地图.png">位置编号</a><a href="https://github.com/Austoin/CQUST-Campus-Tour/releases/download/v1.0.0/CQUST-Campus-Tour.mp4">下载短片</a><a href="CQUST_Campus.blend">总模型</a></nav></header>
+<main>
+<aside><input id="filter" aria-label="搜索建筑" placeholder="按楼名或编号查找"><div id="list"></div></aside>
+<article><figure>
+<div id="bar"><h2><span id="id"></span><span id="heading"></span></h2>
+<div><button id="site">校园场景</button><button id="part">独立模型</button><button id="prev" aria-label="上一个">←</button><button id="next" aria-label="下一个">→</button></div></div>
+<a id="open" target="_blank" title="打开原尺寸截图"><img id="picture" alt=""></a>
+<figcaption><p id="desc"></p></figcaption></figure>
+<div id="tools"><a id="file">Blender 工程</a><a id="shot" target="_blank">查看大图 ↗</a><small id="path"></small></div>
+<footer>截图来自本地 EXE。按 G 打开分栋查看，左右键换楼，Tab 切换周边，Enter 前往。图册中也可用左右键换楼。<br>编号供漫游定位。比例、未拍到的立面、室内和部分附属用房名称按场景推定。规划与实景依据见同目录《使用说明》。</footer>
+</article></main>
+<script>
+const records=/*MODEL_DATA*/[];
+const el=id=>document.getElementById(id)
+let active=9, view=1
+const nodes=records.map(([id,label],index)=>{
+ const b=document.createElement("button")
+ b.innerHTML="<span>"+id+"</span>"+label
+ b.onclick=()=>choose(index)
+ el("list").appendChild(b)
+ return b
+})
+function choose(i){
+ active=(i+records.length)%records.length
+ const [num,label,blend,model,scene,desc]=records[active],src=view?scene:model
+ el("heading").textContent=label
+ el("id").textContent=num
+ el("desc").textContent=desc
+ el("path").textContent=blend
+ el("file").href=blend
+ el("shot").href=src
+ el("open").href=src
+ el("open").dataset.view=view
+ el("picture").src=src
+ el("picture").alt=label+(view?" · 校园场景":" · 独立模型")
+ el("site").setAttribute("aria-pressed",view===1)
+ el("part").setAttribute("aria-pressed",view===0)
+ nodes.forEach((b,j)=>b.setAttribute("aria-pressed",j===active))
+ const panel=el("list"),b=nodes[active]
+ if(b.offsetTop<panel.offsetTop+panel.scrollTop||b.offsetTop+b.offsetHeight>panel.offsetTop+panel.scrollTop+panel.clientHeight)
+    panel.scrollTop=b.offsetTop-panel.offsetTop-panel.clientHeight*.4
+}
+function move(dir){
+ let target=active
+ for(let j=0;j<nodes.length;j++){
+   target=(target+nodes.length+dir)%nodes.length
+   if(!nodes[target].hidden){choose(target);break}
+ }
+}
+el("prev").onclick=()=>move(-1)
+el("next").onclick=()=>move(1)
+el("site").onclick=()=>{view=1;choose(active)}
+el("part").onclick=()=>{view=0;choose(active)}
+el("filter").oninput=e=>{
+ nodes.forEach(b=>b.hidden=!b.textContent.includes(e.target.value.trim()))
+ if(nodes[active].hidden)move(1)
+}
+document.addEventListener("keydown",e=>{
+ if(e.target.tagName==="INPUT")return
+ if(e.key==="ArrowLeft")move(-1)
+ if(e.key==="ArrowRight")move(1)
+})
+choose(active)
+</script></body></html>

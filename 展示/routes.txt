@@ -1,0 +1,104 @@
+PASS 图书馆   [-99.4626, -21.8033]   clearance +10.015 m
+PASS 教学主楼   [-52.6749, -110.9719]   clearance +4.928 m
+PASS 立人运动场   [-247.1877, -255.5074]   clearance +46.786 m
+PASS 博闻楼   [-310.2922, -143.8805]   clearance +3.646 m
+PASS 逸夫楼   [-349.9634, -37.0819]   clearance +2.082 m
+PASS 厚德楼   [-256.452, 38.5711]   clearance +5.222 m
+PASS 博学楼   [-108.3696, 146.1593]   clearance +9.066 m
+PASS 砺志楼   [65.993, 285.6962]   clearance +4.254 m
+PASS 实训车间   [113.3493, 260.3264]   clearance +5.755 m
+PASS 笃行楼   [152.699, 200.8581]   clearance +5.359 m
+PASS 知行楼   [-16.0481, 211.9493]   clearance +5.662 m
+PASS 办公楼   [32.9459, 13.5826]   clearance +6.325 m
+PASS 和园公寓   [273.5474, -39.7884]   clearance +5.462 m
+PASS 和园食堂   [345.7345, -25.9067]   clearance +5.043 m
+PASS 学术交流中心   [389.9068, 6.1864]   clearance +5.307 m
+PASS 东区住宅   [522.6755, -250.8669]   clearance +8.085 m
+PASS 研究生公寓   [193.6889, -346.5553]   clearance +4.287 m
+PASS 网球馆   [298.6333, -346.7966]   clearance +5.607 m
+PASS 体育馆   [231.8441, -265.4852]   clearance +9.961 m
+PASS 立德运动场   [193.3414, -273.5336]   clearance +32.286 m
+PASS 校医院   [112.7824, -366.1292]   clearance +7.455 m
+PASS 容园食堂   [76.8805, -291.9436]   clearance +3.961 m
+PASS 北区球场   [-66.183, -377.2455]   clearance +7.048 m
+PASS 容园公寓   [-20.9551, -296.1788]   clearance +8.021 m
+PASS 学生活动中心   [-77.1323, -248.9364]   clearance +4.626 m
+PASS 石油工程实训基地   [72.653, 142.0586]   clearance +4.848 m
+PASS 实验室群   [-1.7232, 107.3037]   clearance +7.157 m
+PASS 科技大厦   [685.7033, -309.8208]   clearance +7.405 m
+PASS 东区服务用房   [232.0728, 133.1892]   clearance +4.748 m
+PASS 东南实验室   [129.0467, 307.7255]   clearance +3.925 m
+PASS 众创空间   [-422.7426, -89.9591]   clearance +4.588 m
+PASS 结构实验室   [-387.1814, -76.9775]   clearance +2.376 m
+PASS 结构风洞实验室   [-214.7799, -361.1556]   clearance +7.730 m
+PASS 南门   [-198.0238, 101.6393]   clearance +4.091 m
+PASS 西门   [-372.0387, -230.5211]   clearance +4.665 m
+PASS 东门   [480.0346, -38.2431]   clearance +4.260 m
+PASS 铃1   [-154.0678, 40.969]   clearance +0.926 m
+PASS 铃2   [-89.6539, -19.992]   clearance +4.716 m
+PASS 铃3   [148.4264, -70.5242]   clearance +0.387 m
+PASS 铃4   [-247.4144, -249.8873]   clearance +45.340 m
+PASS 铃5   [198.0085, -267.5718]   clearance +38.764 m
+PASS 湖心岛   [152.0314, -76.0117]   clearance +2.322 m
+PASS 通惠桥   [78.3579, -160.3909]   clearance +1.290 m
+PASS 教学主楼  A   [-127.7154, -175.7761]   clearance +1.461 m
+PASS 教学主楼  B   [-108.0784, -204.5735]   clearance +1.461 m
+PASS 教学主楼  C   [-38.9207, -129.9029]   clearance +1.461 m
+PASS 教学主楼  D   [-27.7008, -171.886]   clearance +1.461 m
+PASS 报告厅   [21.0472, -85.0481]   clearance +1.461 m
+PASS 教学主楼   [-76.0304, -183.2176]   clearance +3.105 m
+PASS 博闻楼   [-289.0739, -143.8906]   clearance +1.461 m
+PASS 博闻楼 西区   [-345.929, -154.9888]   clearance +1.461 m
+PASS 逸夫楼   [-354.2425, -31.1923]   clearance +1.461 m
+PASS 逸夫楼 北楼   [-326.7341, -69.0543]   clearance +3.911 m
+PASS 厚德楼  A   [-245.7543, 23.847]   clearance +1.461 m
+PASS 厚德楼  B   [-224.6646, -5.1805]   clearance +1.461 m
+PASS 厚德楼   [-179.6081, 37.1963]   clearance +4.377 m
+PASS 博学楼  A   [-97.6719, 131.4352]   clearance +1.461 m
+PASS 博学楼  B   [-76.5821, 102.4077]   clearance +1.461 m
+PASS 博学楼   [-130.8082, 72.6515]   clearance +4.377 m
+PASS 砺志楼   [76.1188, 274.4132]   clearance +1.461 m
+PASS 砺志楼 西翼   [72.1973, 228.4995]   clearance +3.911 m
+PASS 金工实习车间   [140.3219, 221.4324]   clearance +3.911 m
+PASS 设备安装实训车间   [123.2056, 244.991]   clearance +3.911 m
+PASS 笃行楼   [166.7588, 181.5064]   clearance +3.911 m
+PASS 笃行楼 副楼   [123.0895, 161.9911]   clearance +3.911 m
+PASS 知行楼  A   [-7.0534, 153.566]   clearance +3.911 m
+PASS 知行楼   [-4.4696, 200.4362]   clearance +1.480 m
+PASS 办公楼   [50.6149, 26.4198]   clearance +4.695 m
+PASS 会议中心   [96.4892, 19.8986]   clearance +4.695 m
+PASS 和园  01 舍   [286.9463, -82.1167]   clearance +3.911 m
+PASS 和园  02 舍   [320.1345, -74.7157]   clearance +3.911 m
+PASS 和园  03 舍   [227.9821, -26.6151]   clearance +3.911 m
+PASS 和园  04 舍   [201.9592, -0.529]   clearance +3.911 m
+PASS 和园  05 舍   [194.3315, 38.2793]   clearance +3.911 m
+PASS 和园  06 舍   [192.1694, 73.9882]   clearance +3.911 m
+PASS 和园  07 舍   [328.6644, 14.3971]   clearance +3.911 m
+PASS 和园  08 舍   [304.781, 37.5384]   clearance +3.911 m
+PASS 和园  09 舍   [272.7567, 65.6918]   clearance +3.911 m
+PASS 和园  10 舍   [245.3285, -48.721]   clearance +3.911 m
+PASS 和园食堂   [352.4587, -35.1619]   clearance +1.300 m
+PASS 学术交流中心   [395.9803, -4.8271]   clearance +4.237 m
+PASS 东区服务中心   [615.2418, -312.8074]   clearance +4.695 m
+PASS 东区服务楼   [488.3819, -91.3119]   clearance +4.695 m
+PASS 研究生公寓   [196.4295, -371.5598]   clearance +3.911 m
+PASS 网球馆   [300.227, -371.9917]   clearance +14.029 m
+PASS 体 育 馆   [268.8647, -238.5882]   clearance +11.095 m
+PASS 校医院   [113.6925, -381.5368]   clearance +4.695 m
+PASS 容园食堂   [113.0068, -296.5486]   clearance +1.302 m
+PASS 容园  01 舍   [-107.4196, -346.1438]   clearance +3.911 m
+PASS 容园  02 舍   [-108.1685, -313.2647]   clearance +3.911 m
+PASS 容园  03 舍   [15.4566, -343.641]   clearance +3.911 m
+PASS 容园  04 舍   [14.7832, -312.6353]   clearance +3.911 m
+PASS 容园  05 舍   [15.6054, -272.1871]   clearance +3.911 m
+PASS 容园  06 舍   [15.7339, -243.1697]   clearance +3.911 m
+PASS 学生活动中心   [-58.8295, -269.7047]   clearance +3.674 m
+PASS 石油工程实训基地   [85.1485, 129.2834]   clearance +3.911 m
+PASS 天然气水合物实验室   [7.7485, 87.1896]   clearance +3.911 m
+PASS GAGD 实验室   [34.8734, 126.8224]   clearance +3.911 m
+PASS 科技大厦   [711.089, -309.3742]   clearance +4.695 m
+PASS 东区服务用房   [253.1467, 151.0714]   clearance +4.412 m
+PASS 东南实验室   [118.6445, 300.8106]   clearance +3.911 m
+PASS 众创空间   [-429.5819, -81.4303]   clearance +3.911 m
+PASS 结构实验室   [-396.3508, -64.3568]   clearance +3.911 m
+PASS 结构风洞实验室   [-221.8989, -377.8975]   clearance +3.911 m

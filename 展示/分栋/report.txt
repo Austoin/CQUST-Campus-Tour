@@ -1,0 +1,38 @@
+PASS All districts registered in building viewer
+PASS In frame 01 图书馆
+PASS In frame 02 教学主楼
+PASS In frame 03 立人运动场
+PASS In frame 04 博闻楼
+PASS In frame 05 逸夫楼
+PASS In frame 06 厚德楼
+PASS In frame 07 博学楼
+PASS In frame 08 砺志楼
+PASS In frame 09 实训车间
+PASS In frame 10 笃行楼
+PASS In frame 11 知行楼
+PASS In frame 12 办公楼
+PASS In frame 13 和园公寓
+PASS In frame 14 和园食堂
+PASS In frame 15 学术交流中心
+PASS In frame 16 东区住宅
+PASS In frame 17 研究生公寓
+PASS In frame 18 网球馆
+PASS In frame 19 体育馆
+PASS In frame 20 立德运动场
+PASS In frame 21 校医院
+PASS In frame 22 容园食堂
+PASS In frame 23 北区球场
+PASS In frame 24 容园公寓
+PASS In frame 25 学生活动中心
+PASS In frame 26 石油工程实训基地
+PASS In frame 27 实验室群
+PASS In frame 28 科技大厦
+PASS In frame 29 东区服务用房
+PASS In frame 30 东南实验室
+PASS In frame 31 众创空间
+PASS In frame 32 结构实验室
+PASS In frame 33 结构风洞实验室
+PASS View wrap / context
+PASS Return to player
+PASS Enter selected district
+WINGS TEST PASSED

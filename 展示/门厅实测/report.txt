@@ -1,0 +1,160 @@
+PASS Walk inside 教学主楼  A offset 1.20
+PASS Exit 教学主楼  A
+PASS Walk inside 教学主楼  B offset 1.20
+PASS Exit 教学主楼  B
+PASS Walk inside 教学主楼  C offset 1.20
+PASS Exit 教学主楼  C
+PASS Walk inside 教学主楼  D offset 1.20
+PASS Exit 教学主楼  D
+PASS Walk inside 报告厅 offset 1.20
+PASS Exit 报告厅
+PASS Walk inside 教学主楼 offset 1.15
+PASS Exit 教学主楼
+PASS Walk inside 博闻楼 offset 1.20
+PASS Exit 博闻楼
+PASS Walk inside 博闻楼 西区 offset 1.20
+PASS Exit 博闻楼 西区
+PASS Walk inside 逸夫楼 offset 1.19
+PASS Exit 逸夫楼
+PASS Walk inside 逸夫楼 北楼 offset 1.20
+PASS Exit 逸夫楼 北楼
+PASS Walk inside 厚德楼  A offset 1.20
+PASS Exit 厚德楼  A
+PASS Walk inside 厚德楼  B offset 1.20
+PASS Exit 厚德楼  B
+PASS Walk inside 厚德楼 offset 1.20
+PASS Exit 厚德楼
+PASS Walk inside 博学楼  A offset 1.20
+PASS Exit 博学楼  A
+PASS Walk inside 博学楼  B offset 1.20
+PASS Exit 博学楼  B
+PASS Walk inside 博学楼 offset 1.20
+PASS Exit 博学楼
+PASS Walk inside 砺志楼 offset 1.20
+PASS Exit 砺志楼
+PASS Walk inside 砺志楼 西翼 offset 1.20
+PASS Exit 砺志楼 西翼
+PASS Walk inside 金工实习车间 offset 1.19
+PASS Exit 金工实习车间
+PASS Walk inside 设备安装实训车间 offset 1.22
+PASS Exit 设备安装实训车间
+PASS Walk inside 笃行楼 offset 1.17
+PASS Exit 笃行楼
+PASS Walk inside 笃行楼 副楼 offset 1.15
+PASS Exit 笃行楼 副楼
+PASS Walk inside 知行楼  A offset 1.22
+PASS Exit 知行楼  A
+PASS Walk inside 知行楼 offset 1.22
+PASS Exit 知行楼
+PASS Walk inside 办公楼 offset 1.20
+PASS Exit 办公楼
+PASS Walk inside 会议中心 offset 1.20
+PASS Exit 会议中心
+PASS Walk inside 和园  01 舍 offset 1.17
+PASS Exit 和园  01 舍
+PASS Walk inside 和园  02 舍 offset 1.17
+PASS Exit 和园  02 舍
+PASS Walk inside 和园  03 舍 offset 1.17
+PASS Exit 和园  03 舍
+PASS Walk inside 和园  04 舍 offset 1.17
+PASS Exit 和园  04 舍
+PASS Walk inside 和园  05 舍 offset 1.17
+PASS Exit 和园  05 舍
+PASS Walk inside 和园  06 舍 offset 1.17
+PASS Exit 和园  06 舍
+PASS Walk inside 和园  07 舍 offset 1.17
+PASS Exit 和园  07 舍
+PASS Walk inside 和园  08 舍 offset 1.17
+PASS Exit 和园  08 舍
+PASS Walk inside 和园  09 舍 offset 1.17
+PASS Exit 和园  09 舍
+PASS Walk inside 和园  10 舍 offset 1.20
+PASS Exit 和园  10 舍
+PASS Walk inside 和园食堂 offset 1.22
+PASS Exit 和园食堂
+PASS Walk inside 学术交流中心 offset 1.15
+PASS Exit 学术交流中心
+PASS Walk inside 东区服务中心 offset 1.20
+PASS Exit 东区服务中心
+PASS Walk inside 东区服务楼 offset 1.20
+PASS Exit 东区服务楼
+PASS Walk inside 研究生公寓 offset 1.20
+PASS Exit 研究生公寓
+PASS Walk inside 网球馆 offset 1.20
+PASS Exit 网球馆
+PASS Walk inside 体 育 馆 offset 1.20
+PASS Exit 体 育 馆
+PASS Walk inside 校医院 offset 1.15
+PASS Exit 校医院
+PASS Walk inside 容园食堂 offset 1.20
+PASS Exit 容园食堂
+PASS Walk inside 容园  01 舍 offset 1.17
+PASS Exit 容园  01 舍
+PASS Walk inside 容园  02 舍 offset 1.17
+PASS Exit 容园  02 舍
+PASS Walk inside 容园  03 舍 offset 1.17
+PASS Exit 容园  03 舍
+PASS Walk inside 容园  04 舍 offset 1.17
+PASS Exit 容园  04 舍
+PASS Walk inside 容园  05 舍 offset 1.17
+PASS Exit 容园  05 舍
+PASS Walk inside 容园  06 舍 offset 1.17
+PASS Exit 容园  06 舍
+PASS Walk inside 学生活动中心 offset 1.22
+PASS Exit 学生活动中心
+PASS Walk inside 石油工程实训基地 offset 1.20
+PASS Exit 石油工程实训基地
+PASS Walk inside 天然气水合物实验室 offset 1.20
+PASS Exit 天然气水合物实验室
+PASS Walk inside GAGD 实验室 offset 1.20
+PASS Exit GAGD 实验室
+PASS Walk inside 科技大厦 offset 1.20
+PASS Exit 科技大厦
+PASS Walk inside 东区服务用房 offset 1.20
+PASS Exit 东区服务用房
+PASS Walk inside 东南实验室 offset 1.22
+PASS Exit 东南实验室
+PASS Walk inside 众创空间 offset 1.20
+PASS Exit 众创空间
+PASS Walk inside 结构实验室 offset 1.20
+PASS Exit 结构实验室
+PASS Walk inside 结构风洞实验室 offset 1.20
+PASS Exit 结构风洞实验室
+PASS All districts registered in building viewer
+PASS In frame 01 图书馆
+PASS In frame 02 教学主楼
+PASS In frame 03 立人运动场
+PASS In frame 04 博闻楼
+PASS In frame 05 逸夫楼
+PASS In frame 06 厚德楼
+PASS In frame 07 博学楼
+PASS In frame 08 砺志楼
+PASS In frame 09 实训车间
+PASS In frame 10 笃行楼
+PASS In frame 11 知行楼
+PASS In frame 12 办公楼
+PASS In frame 13 和园公寓
+PASS In frame 14 和园食堂
+PASS In frame 15 学术交流中心
+PASS In frame 16 东区住宅
+PASS In frame 17 研究生公寓
+PASS In frame 18 网球馆
+PASS In frame 19 体育馆
+PASS In frame 20 立德运动场
+PASS In frame 21 校医院
+PASS In frame 22 容园食堂
+PASS In frame 23 北区球场
+PASS In frame 24 容园公寓
+PASS In frame 25 学生活动中心
+PASS In frame 26 石油工程实训基地
+PASS In frame 27 实验室群
+PASS In frame 28 科技大厦
+PASS In frame 29 东区服务用房
+PASS In frame 30 东南实验室
+PASS In frame 31 众创空间
+PASS In frame 32 结构实验室
+PASS In frame 33 结构风洞实验室
+PASS View wrap / context
+PASS Return to player
+PASS Enter selected district
+WINGS TEST PASSED
